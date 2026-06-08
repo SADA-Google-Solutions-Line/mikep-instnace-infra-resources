@@ -1,0 +1,13 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: mikep-instnace-infra-resources
+  description: Provisioned GCP compute-instance resource managed via GitHub and Terraform Cloud
+  annotations:
+    github.com/project-slug: SADA-Google-Solutions-Line/mikep-instnace-infra-resources
+    hashicorp.com/terraform-workspace: mikep-instnace-infra-resources
+    hashicorp.com/terraform-organization: sadadev
+spec:
+  type: service
+  lifecycle: production
+  owner: guest
